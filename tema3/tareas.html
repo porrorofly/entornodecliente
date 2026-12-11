@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <script src="tareas.js" defer></script>
+  <style>
+    .high {
+      background-color: lightcoral;
+    }
+    .medium {
+      background-color: rgb(221, 162, 89);
+    }
+    .low {
+      background-color: rgb(58, 107, 58);;
+    }
+    .btnDelete{background-color: rgb(139, 34, 34);color: white;margin: 2px 10px}
+  </style>
+  <body>
+    <form action="" id="form-create-task">
+      <p><label for="project">Proyecto:</label>
+        <select name="project" id="project">
+          <option value="" selected disabled>Elige un proyecto</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="title">Título</label>
+        <input
+          type="text"
+          id="title"
+          name="title"
+          required
+          minlength="5"
+          maxlength="120"
+        />
+      </p>
+      <p>
+        <input type="checkbox" name="start-node" id="start-node" />
+        <label for="start">Nodo de inicio</label>
+      </p>
+      <p>
+        <label for="priority">Prioridad</label>
+        <select name="priority" id="priority">
+          <option value="" selected disable>Elige una opción</option>
+          <option value="low" class="low">Baja</option>
+          <option value="medium" class="medium">Media</option>
+          <option value="low" class="high">Alta</option>
+        </select>
+      </p>
+    </form>
+    <h1>tareas</h1>
+    <ul id="task-list"></ul>
+
+    <p><input type="submit" value="Enviar"></p>
+  </body>
+</html>
